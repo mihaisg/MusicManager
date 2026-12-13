@@ -3,17 +3,19 @@
 <html lang="en">
 
   <head>
-  
+
     <meta charset="UTF-8">
-	
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	
-    <title>Music Manager App</title>
-	
+
+    <meta name="description" content="Take complete control of your MP3 collection with Music Manager – a modern Windows 11 application for ID3v1 & ID3v2.3 tag editing, batch renaming, album organization, and audio playback.">
+
+    <title>Music Manager – MP3 Tag Editor &amp; Music Manager for Windows 11</title>
+
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2360cdff' d='M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z'/%3E%3C/svg%3E">
-    
-	<style>
-	
+
+    <style>
+
       /* --- Hamburger Button --- */
       .hamburger-btn {
         display: none;
@@ -198,7 +200,6 @@
         align-items: center;
         justify-content: center;
         color: #000;
-        /* Makes the music note black to match your buttons */
       }
 
       .brand-icon svg {
@@ -216,7 +217,6 @@
         display: flex;
         align-items: center;
         gap: 8px;
-        /* Adds perfect spacing between the icon and the word */
         color: var(--text-secondary);
         text-decoration: none;
         margin-left: 32px;
@@ -229,7 +229,6 @@
         width: 18px;
         height: 18px;
         fill: currentColor;
-        /* Automatically matches the link's hover color */
       }
 
       .nav-links a:hover {
@@ -426,7 +425,6 @@
         margin-bottom: 8px;
       }
 
-      /* This applies the smart theme color and spacing to the text */
       .info-box p {
         color: var(--text-secondary);
         margin-bottom: 8px;
@@ -467,7 +465,6 @@
         /* Transform the links into a drop-down menu */
         .nav-links {
           display: none;
-          /* Hidden until clicked */
           position: absolute;
           top: 100%;
           left: 0;
@@ -510,7 +507,6 @@
 
       .hero-gallery img {
         width: 220px;
-        /* Made the pictures significantly bigger */
         aspect-ratio: 16/9;
         object-fit: cover;
         border-radius: var(--radius-sm);
@@ -604,84 +600,78 @@
         right: 40px;
       }
     </style>
-	
+
   </head>
-  
+
   <body>
-  
+
     <nav>
-	
+
       <div class="brand">
-	  
+
         <div class="brand-icon">
           <svg viewBox="0 0 24 24">
             <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
           </svg>
-		  
         </div>
-		
+
         <span>Music Manager</span>
-		
+
       </div>
-	  
+
       <button id="mobileMenuBtn" class="hamburger-btn" aria-label="Open Menu">
-	  
         <svg viewBox="0 0 24 24">
           <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
         </svg>
-		
       </button>
-	  
+
       <div class="nav-links">
-	  
+
         <a href="#features">
-		
           <svg viewBox="0 0 24 24">
             <path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" />
-          </svg> Features </a>
-		  
+          </svg> Features
+        </a>
+
         <a href="#templates">
-		
           <svg viewBox="0 0 24 24">
             <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.06-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.73 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.06.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .43-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.49-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
-          </svg> How it Works </a>
-		  
+          </svg> How it Works
+        </a>
+
         <a href="#safety">
-		
           <svg viewBox="0 0 24 24">
             <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
-          </svg> Safety </a>
-		  
-		  <a href="#contact">
-		  
+          </svg> Safety
+        </a>
+
+        <a href="#contact">
           <svg viewBox="0 0 24 24">
             <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-          </svg> Contact 
-		  
+          </svg> Contact
         </a>
-       
-	   <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
           <svg id="moonIcon" viewBox="0 0 24 24" style="display: none;">
             <path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z" />
           </svg>
-		  
+
           <svg id="sunIcon" viewBox="0 0 24 24">
             <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0-.39.39-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0-.39.39-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0 .39-.39.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36c.39-.39.39-1.03 0-1.41-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" />
           </svg>
-		  
         </button>
-		
+
       </div>
-	  
+
     </nav>
-	
+
     <!-- Hero Section -->
     <header class="hero">
       <div class="hero-badge">Music Manager</div>
       <h1>Take complete control of your <br>
-        <span class="text-accent">digital music library.</span>
+        <span class="text-accent">MP3 music collection</span>
       </h1>
-      <p>A lightning-fast, native audio utility built specifically for Windows 11. Whether you are organizing a single album or a massive archive of 10,000+ tracks, Music Manager combines intelligent batch renaming, deep metadata tagging, and a built-in player into one seamless, secure interface.</p>
+      <p>A powerful, modern Windows 11 application that brings together advanced ID3v1 &amp; ID3v2.3 MP3 tag editing, batch processing, intelligent file renaming, album organization, and an integrated music player in one seamless, offline interface.</p>
       <div class="hero-actions">
         <a href="https://apps.microsoft.com/store/detail/9PD099MW2HGJ?cid=DevShareMCLPCS" class="btn btn-primary">
           <!-- Windows Icon -->
@@ -696,10 +686,9 @@
           </svg> Explore Features
         </a>
       </div>
-	  
+
       <!-- App Screenshot Gallery -->
       <div class="hero-gallery">
-	  
         <img src="img/1.png" alt="Screenshot 1" onclick="openModal(0)">
         <img src="img/2.png" alt="Screenshot 2" onclick="openModal(1)">
         <img src="img/3.png" alt="Screenshot 3" onclick="openModal(2)">
@@ -708,19 +697,18 @@
         <img src="img/6.png" alt="Screenshot 6" onclick="openModal(5)">
         <img src="img/7.png" alt="Screenshot 7" onclick="openModal(6)">
         <img src="img/8.png" alt="Screenshot 8" onclick="openModal(7)">
-		<img src="img/9.png" alt="Screenshot 8" onclick="openModal(8)">
-		<img src="img/10.png" alt="Screenshot 8" onclick="openModal(9)">
-		<img src="img/11.png" alt="Screenshot 8" onclick="openModal(10)">
-		<img src="img/12.png" alt="Screenshot 8" onclick="openModal(11)">
-		
+        <img src="img/9.png" alt="Screenshot 9" onclick="openModal(8)">
+        <img src="img/10.png" alt="Screenshot 10" onclick="openModal(9)">
+        <img src="img/11.png" alt="Screenshot 11" onclick="openModal(10)">
+        <img src="img/12.png" alt="Screenshot 12" onclick="openModal(11)">
       </div>
-	  
+
     </header>
-	
-    <!-- Hero Section -->
+
+    <!-- Core Pillars Section -->
     <section class="container section-padding" id="features">
-      <h2 class="text-center" style="font-size: 2.5rem; margin-bottom: 16px;">Everything you need. <br>100% locally processed. </h2>
-      <p class="text-center text-secondary" style="max-width: 600px; margin: 0 auto;">Fully optimized for Light and Dark themes, it adapts perfectly to your desktop environment while keeping your files private.</p>
+      <h2 class="text-center" style="font-size: 2.5rem; margin-bottom: 16px;">Powerful features. Smart automation. <br>100% locally processed.</h2>
+      <p class="text-center" style="color: var(--text-secondary); max-width: 640px; margin: 0 auto;">Enjoy a Windows 11-inspired interface with full Light and Dark theme support, designed for speed, convenience, and complete privacy.</p>
       <div class="grid-2">
         <div class="card">
           <div class="card-icon">
@@ -729,7 +717,7 @@
             </svg>
           </div>
           <h3>Intelligent Auto-Tagging</h3>
-          <p>Stop typing file names manually. Drop a standard Tracklist.txt file into your album folder, and Music Manager will instantly auto-match, rename, and tag the entire folder in seconds.</p>
+          <p>Provide a supported Tracklist.txt file to automatically match tracks, rename files, and apply metadata—across individual albums or large folder structures containing hundreds of albums.</p>
         </div>
         <div class="card">
           <div class="card-icon">
@@ -737,8 +725,8 @@
               <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12zM10 9h8v2h-8zm0 3h4v2h-4zm0-6h8v2h-8z" />
             </svg>
           </div>
-          <h3>Advanced Mass Tagging</h3>
-          <p>Edit individual tracks or mass-tag your entire collection simultaneously. The engine is optimized to scale beautifully up to 10,000+ files without breaking a sweat.</p>
+          <h3>Advanced MP3 Tag Editor</h3>
+          <p>Edit ID3v1 and ID3v2.3 tags on single tracks or mass-edit entire collections simultaneously, backed by a local database cache that makes subsequent scans of 10,000+ files dramatically faster.</p>
         </div>
         <div class="card">
           <div class="card-icon">
@@ -746,8 +734,8 @@
               <path d="M12 3v9.28c-.47-.17-.97-.28-1.5-.28C8.01 12 6 14.01 6 16.5S8.01 21 10.5 21c2.31 0 4.2-1.75 4.45-4H15V6h4V3h-7z" />
             </svg>
           </div>
-          <h3>Integrated Player</h3>
-          <p>Audition your files directly inside the application. Enjoy an immersive playback experience powered by a stunning, dynamically generated random waveform visualizer.</p>
+          <h3>Integrated Player &amp; Visualizer</h3>
+          <p>Listen without leaving the app. Enjoy built-in audio playback featuring a dynamically generated waveform visualizer, player notifications, and Windows taskbar playback controls.</p>
         </div>
         <div class="card">
           <div class="card-icon">
@@ -755,253 +743,248 @@
               <path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z" />
             </svg>
           </div>
-          <h3>Multi-Level Undo Stack</h3>
-          <p>Made a mistake? Our intelligent local backup lets you completely revert batch changes or specific tweaks with a single click, even after you hit save.</p>
-        
-		</div>
-		
+          <h3>In-Memory Undo &amp; Redo</h3>
+          <p>Made a mistake? Reverse saved tag modifications, redo undone changes, and restore previously embedded album artwork across single files or batch edits—without generating clutter backup files.</p>
+        </div>
       </div>
-	  
-</section>
-	
+    </section>
+
+    <!-- Templates Section -->
     <section class="template-section section-padding" id="templates">
-	
+
       <div class="container">
-	  
-        <h2 class="text-center" style="color: var(--text-primary); font-size: 2.2rem; margin-bottom: 48px;">Say goodbye to manual typing.</h2>
-		
+
+        <h2 class="text-center" style="color: var(--text-primary); font-size: 2.2rem; margin-bottom: 48px;">Turn repetitive organization into an automated workflow.</h2>
+
         <div class="grid-2">
-		
+
           <div>
-            <h3 style="color: var(--text-primary);">1. Intelligent Tracklist Renamer</h3>
-            <p style="color: var(--text-secondary); margin-top: 12px; margin-bottom: 16px;">Say goodbye to manually typing out file names. If you have an album folder where songs start sequentially (e.g., 01, 02, 03), the app will instantly auto-match and batch-rename the entire folder using a simple Tracklist.txt template.</p>
-            
+            <h3 style="color: var(--text-primary);">1. Intelligent Album Renaming</h3>
+            <p style="color: var(--text-secondary); margin-top: 12px; margin-bottom: 16px;">Stop manually renaming every track. Place a simple Tracklist.txt file in an album folder—or scan directories containing hundreds of albums—to automatically match and batch-rename your tracks.</p>
+
             <div class="code-box"><span class="code-comment">// Supported Tracklist Template:</span>
-01. Song Title 1 
-02. Song Title 2 
-03. Song Title 3
+1. Song Title 1
+2. Song Title 2
+3. Song Title 3
 ...
 10. Song Title 10</div>
           </div>
-		  
+
           <div>
-            <h3 style="color: var(--text-primary);">2. Automated Metadata Editor</h3>
-            <p style="color: var(--text-secondary); margin-top: 12px; margin-bottom: 16px;">Instantly tag an entire selection or complete album using advanced automated parsing. By referencing a structured Tracklist.txt file, the app automatically extracts and applies high-level album metadata alongside granular track info.</p>
-            
+            <h3 style="color: var(--text-primary);">2. Automated Metadata Extraction</h3>
+            <p style="color: var(--text-secondary); margin-top: 12px; margin-bottom: 16px;">Automatically extract and apply Album Artist, Album Name, Release Year, Track Numbers, Track Titles, and Composer credits across individual albums or entire folder collections.</p>
+
             <div class="code-box"><span class="code-comment">// Supported Metadata Template:</span>
-Artist - Album (YYYY) 
-RLS - dd.mm.YYYY 
+Artist - Album (YYYY)
+RLS - dd.mm.YYYY
 
-Tracklist: 
-01. Song Title 1 (Prod. Composer) 
-02. Song Title 2 (Prod. Composer)
+Tracklist:
+
+1. Song Title 1 (Prod. Composer)
+2. Song Title 2 (Prod. Composer)
 ...
-10. Song Title 10 (Prod. Composer)
-
-</div>
+10. Song Title 10 (Prod. Composer)</div>
           </div>
-		  
+
         </div>
-		
+
       </div>
-	  
+
     </section>
-	
+
+    <!-- Detailed Features & Safety Section -->
     <section class="container section-padding">
-	
+
       <h2 style="font-size: 2rem; margin-bottom: 12px;">Everything under the hood.</h2>
-	  
-      <p style="color: var(--text-secondary);">Extensive metadata support across your entire collection.</p>
-	  
-	<div class="feature-list">
-        
+
+      <p style="color: var(--text-secondary);">Built for speed, reliability, and complete transparency across your MP3 collection.</p>
+
+      <div class="feature-list">
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z" />
           </svg>
           <div>
-            <strong>Native Windows 11 Design</strong>
-            <span>Modern interface with seamless Light and Dark theme support.</span>
+            <strong>Windows 11 Light &amp; Dark Themes</strong>
+            <span>Modern, responsive interface tailored to match your Windows desktop theme.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
           </svg>
           <div>
-            <strong>Massive Library Handling</strong>
-            <span>Lightning-fast optimization for processing collections of 10,000+ files.</span>
+            <strong>Fast Local Database Cache</strong>
+            <span>Scan 10,000 files in ~5 minutes initially and ~30 seconds on subsequent scans.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
           </svg>
           <div>
-            <strong>Auto-Artwork Detection</strong>
-            <span>Automatically locate and embed local Cover.jpg or Cover.png images.</span>
+            <strong>Automatic Artwork Detection</strong>
+            <span>Auto-detect local Cover.jpg or Cover.png files, or manually embed and replace covers across albums.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z" />
           </svg>
           <div>
-            <strong>Precision Track Editing</strong>
-            <span>Fine-tune individual files. Edit Title, Artist, Composer, BPM, Genre, Year, and Comments.</span>
+            <strong>Complete ID3v1 &amp; ID3v2.3 Tagging</strong>
+            <span>Edit Title, Artist, Album, Album Artist, Composer, Genre, Year, Comment, and BPM.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M2 17h2v.5H3v1h1v.5H2v1h3v-4H2v1zm1-9h1V4H2v1h1v3zm-1 3h1.8L2 13.1v.9h3v-1H3.2L5 10.9V10H2v1zm5-6v2h14V5H7zm0 14h14v-2H7v2zm0-6h14v-2H7v2z" />
           </svg>
           <div>
-            <strong>Track & Disc Sequencing</strong>
-            <span>Easily manage and apply current/total track and disc numbers.</span>
+            <strong>Track &amp; Disc Numbering</strong>
+            <span>Manage track and disc sequencing cleanly, including both current and total values.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.41zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z" />
           </svg>
           <div>
-            <strong>Real-Time Tag Tracking</strong>
-            <span>Dynamically monitor saved, pending, and missing tags at a glance.</span>
+            <strong>Real-Time Metadata Monitoring</strong>
+            <span>Track saved, modified, and missing metadata fields across your files in real time.</span>
           </div>
         </div>
-        
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z" />
           </svg>
           <div>
-            <strong>Live Modification Logging</strong>
-            <span>Toggle a real-time log to monitor the exact changes made to your files.</span>
+            <strong>Real-Time Activity Logging</strong>
+            <span>Review the exact changes, modifications, and operations performed on your files whenever needed.</span>
           </div>
         </div>
-        
+
+        <div class="feature-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+          </svg>
+          <div>
+            <strong>Drag &amp; Drop + Robust Error Handling</strong>
+            <span>Drop files and folders straight in, backed by resilient batch processing built for edge cases.</span>
+          </div>
+        </div>
+
         <div class="feature-item">
           <svg viewBox="0 0 24 24">
             <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
           </svg>
           <div>
-            <strong>100% Offline Processing</strong>
-            <span>Complete data privacy with fully local operations and zero cloud uploads.</span>
+            <strong>100% Offline &amp; Private</strong>
+            <span>Processed entirely locally with zero cloud uploads and no third-party sharing.</span>
           </div>
         </div>
-		
-		<div class="feature-item">
-          <svg viewBox="0 0 24 24">
-            <path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z" />
-          </svg>
-          <div>
-            <strong>Multi-Level Undo Stack</strong>
-            <span>Made a mistake? Our intelligent local backup lets you completely revert batch changes with a single click.</span>
-          </div>
-        </div>
-        
+
       </div>
-		
-    </div>
-	  
+
       <div class="info-box" id="safety">
         <h4>Important Notes Before Using</h4>
         <p>
-          <strong>Data Safety:</strong> While our editing engine is rigorously tested to safely manage large-scale libraries, we always highly recommend backing up your important audio files before executing major batch operations.
+          <strong>Data Safety:</strong> Although Music Manager is extensively tested to handle large music collections and batch operations reliably, we always recommend keeping backups of your important audio files before performing major modifications.
         </p>
         <p>
-          <strong>Architecture Note:</strong> The application must remain open for the Undo history stack to persist. Closing the application finalizes the saved changes to disk.
+          <strong>Session Undo History:</strong> In-memory undo and redo history remains available throughout your active application session—even after saving changes to disk—and is cleared when the application closes.
         </p>
       </div>
-	  
+
     </section>
-	
-		<section class="container section-padding" id="contact" style="border-top: 1px solid var(--border-color);">
-	
-			<h2 class="text-center" style="color: var(--text-primary); font-size: 2.5rem; margin-bottom: 16px;">
-			  Get in touch.
-			</h2>
 
-			<p class="text-center" style="color: var(--text-secondary); max-width: 600px; margin: 0 auto; font-size: 1.15rem;">
-			  Have a question, found a bug, or want more features? Reach out through any of the channels below.
-			</p>
-			
-		  <div class="grid-2" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 40px;">
-			
-			<a href="mailto:smg.mihai@gmail.com" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
-			  <div class="card-icon" style="margin-bottom: 16px;">
-				<svg viewBox="0 0 24 24">
-				  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-				</svg>
-			  </div>
-			  <h3 style="margin-bottom: 8px; justify-content: center;">Email</h3>
-			  <p style="color: var(--text-secondary); font-size: 1.05rem;">smg.mihai@gmail.com</p>
-			</a>
+    <section class="container section-padding" id="contact" style="border-top: 1px solid var(--border-color);">
 
-			<a href="https://github.com/mihaisg/MusicManager/issues" target="_blank" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
-			  <div class="card-icon" style="margin-bottom: 16px;">
-				<svg viewBox="0 0 24 24">
-				  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
-				</svg>
-			  </div>
-			  <h3 style="margin-bottom: 8px; justify-content: center;">Report an Issue</h3>
-			  <p style="color: var(--text-secondary); font-size: 1.05rem;">Submit bugs or feature requests</p>
-			</a>
+      <h2 class="text-center" style="color: var(--text-primary); font-size: 2.5rem; margin-bottom: 16px;">
+        Get in touch.
+      </h2>
 
-			<a href="https://github.com/mihaisg/MusicManager/pulls" target="_blank" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
-			  <div class="card-icon" style="margin-bottom: 16px;">
-				<svg viewBox="0 0 24 24">
-				  <path d="M12 2C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7zm2.85 11.1l-.85.6V16h-4v-2.3l-.85-.6A4.997 4.997 0 017 9c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.63-.8 3.16-2.15 4.1zM10 20h4v2h-4v-2z" />
-				</svg>
-			  </div>
-			  <h3 style="margin-bottom: 8px; justify-content: center;">Features</h3>
-			  <p style="color: var(--text-secondary); font-size: 1.05rem;">Request more features</p>
-			</a>
+      <p class="text-center" style="color: var(--text-secondary); max-width: 600px; margin: 0 auto; font-size: 1.15rem;">
+        Have a question, found a bug, or want more features? Reach out through any of the channels below.
+      </p>
 
-		  </div>
-		  
-	</section>
-	
+      <div class="grid-2" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 40px;">
+
+        <a href="mailto:smg.mihai@gmail.com" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
+          <div class="card-icon" style="margin-bottom: 16px;">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 8px; justify-content: center;">Email</h3>
+          <p style="color: var(--text-secondary); font-size: 1.05rem;">smg.mihai@gmail.com</p>
+        </a>
+
+        <a href="https://github.com/mihaisg/MusicManager/issues" target="_blank" rel="noopener noreferrer" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
+          <div class="card-icon" style="margin-bottom: 16px;">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 8px; justify-content: center;">Report an Issue</h3>
+          <p style="color: var(--text-secondary); font-size: 1.05rem;">Submit bugs or feature requests</p>
+        </a>
+
+        <a href="https://github.com/mihaisg/MusicManager/pulls" target="_blank" rel="noopener noreferrer" class="card" style="text-decoration: none; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
+          <div class="card-icon" style="margin-bottom: 16px;">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7zm2.85 11.1l-.85.6V16h-4v-2.3l-.85-.6A4.997 4.997 0 017 9c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.63-.8 3.16-2.15 4.1zM10 20h4v2h-4v-2z" />
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 8px; justify-content: center;">Features</h3>
+          <p style="color: var(--text-secondary); font-size: 1.05rem;">Request more features</p>
+        </a>
+
+      </div>
+
+    </section>
+
     <footer>
-	
-		<div class="brand" style="justify-content: center; margin-bottom: 16px; font-size: 1.3rem; color: var(--text-primary);">
-		
-			<div class="brand-icon" style="width: 28px; height: 28px;">
-			  <svg viewBox="0 0 24 24">
-				<path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
-			  </svg>
-			</div>
-			
-			<span style="font-weight: 600;">Music Manager</span>
-			
-		  </div>
-		  
-		  <p style="font-size: 1.05rem; color: var(--text-secondary);">
-			100% Offline & Private. Nothing is ever uploaded to the cloud.
-		  </p>
-		  
-		  <p style="margin-top: 12px; font-size: 0.95rem; color: var(--text-secondary);">
-			&copy; SMG 2026. All rights reserved.
-		  </p>
-	  
+
+      <div class="brand" style="justify-content: center; margin-bottom: 16px; font-size: 1.3rem; color: var(--text-primary);">
+
+        <div class="brand-icon" style="width: 28px; height: 28px;">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+          </svg>
+        </div>
+
+        <span style="font-weight: 600;">Music Manager</span>
+
+      </div>
+
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">
+        100% Offline &amp; Private. Nothing is ever uploaded to the cloud.
+      </p>
+
+      <p style="margin-top: 12px; font-size: 0.95rem; color: var(--text-secondary);">
+        &copy; SMG 2026. All rights reserved.
+      </p>
+
     </footer>
-	
+
     <!-- Fullscreen Image Modal -->
-	
     <div id="imageModal" class="modal" onclick="closeModal(event)">
-	
+
       <span class="modal-close" onclick="forceClose()">&times;</span>
       <span class="modal-nav prev" onclick="changeImage(-1)">&#10094;</span>
-      <img class="modal-content" id="expandedImg">
+      <img class="modal-content" id="expandedImg" alt="Expanded App Screenshot">
       <span class="modal-nav next" onclick="changeImage(1)">&#10095;</span>
-	  
+
     </div>
-	
+
     <script>
       // Store your image paths in an array
       const images = ["img/1.png", "img/2.png", "img/3.png", "img/4.png", "img/5.png", "img/6.png", "img/7.png", "img/8.png", "img/9.png", "img/10.png", "img/11.png", "img/12.png"];
@@ -1087,8 +1070,8 @@ Tracklist:
       const mobileMenuBtn = document.getElementById('mobileMenuBtn');
       const navLinks = document.querySelector('.nav-links');
       // Toggle menu open/close when clicking the hamburger
-      mobileMenuBtn.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
+      mobileMenuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
       });
       // Automatically close the menu when a link is clicked
       const navItems = navLinks.querySelectorAll('a');
@@ -1097,9 +1080,9 @@ Tracklist:
           navLinks.classList.remove('active');
         });
       });
-	  
+
     </script>
-	
+
   </body>
-  
+
 </html>
